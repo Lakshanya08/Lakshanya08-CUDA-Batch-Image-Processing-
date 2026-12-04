@@ -1,0 +1,6 @@
+batch_sobel
+*.o
+*.out
+.venv/
+__pycache__/
+.ipynb_checkpoints/

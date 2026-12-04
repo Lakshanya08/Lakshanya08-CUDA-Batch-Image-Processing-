@@ -1,0 +1,6 @@
+Add your real Colab screenshots to this folder. README image paths expect:
+gpu_information.png
+dataset_generation.png
+cuda_compilation.png
+program_execution.png
+image_processing_result.png
